@@ -1,6 +1,6 @@
 # MedSupply Intelligence — Technical Deep Dive
 
-**Singularity 2026, Track 2.** "Know before the shortage."
+"Know before the shortage."
 
 This document is the full technical explanation of the system: architecture, data pipeline, every algorithm, every API endpoint, the database schema, and the frontend. It is written for a technical judging round — it goes past the README's "what" into the "how" and "why".
 

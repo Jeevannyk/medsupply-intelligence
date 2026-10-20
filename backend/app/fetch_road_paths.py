@@ -53,7 +53,7 @@ def fetch() -> dict:
         for b in HOSPITALS[i + 1:]:
             r = httpx.get(URL.format(a=f"{a[4]},{a[3]}", b=f"{b[4]},{b[3]}"),
                           params={"overview": "full", "geometries": "geojson"},
-                          headers={"User-Agent": "singularity-hackathon-data/1.0"}, timeout=60)
+                          headers={"User-Agent": "medsupply-data/1.0"}, timeout=60)
             r.raise_for_status()
             data = r.json()
             if data.get("code") != "Ok":

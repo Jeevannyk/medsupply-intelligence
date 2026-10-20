@@ -20,7 +20,7 @@ def fetch() -> dict:
     ids = [h[0] for h in HOSPITALS]
     coords = ";".join(f"{h[4]},{h[3]}" for h in HOSPITALS)           # OSRM wants lon,lat
     r = httpx.get(URL.format(coords=coords), params={"annotations": "distance,duration"},
-                  headers={"User-Agent": "singularity-hackathon-data/1.0"}, timeout=60)
+                  headers={"User-Agent": "medsupply-data/1.0"}, timeout=60)
     r.raise_for_status()
     t = r.json()
     if t.get("code") != "Ok":

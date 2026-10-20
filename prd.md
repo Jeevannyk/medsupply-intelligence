@@ -1,4 +1,4 @@
-# PRD: Medical Supply Intelligence (Singularity 2026, Track 2)
+# PRD: Medical Supply Intelligence
 
 > "Know before the shortage."
 

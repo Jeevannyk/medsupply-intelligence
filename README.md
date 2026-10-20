@@ -1,4 +1,4 @@
-# MedSupply Intelligence: Singularity 2026, Track 2 MVP
+# MedSupply Intelligence
 
 "Know before the shortage." Forecasts medicine demand per hospital, predicts stock-outs against supplier lead times, flags stock that will expire unused, and redistributes stock between hospitals with a verified optimiser. Hospitals coordinate transfers through a built-in exchange.
 
